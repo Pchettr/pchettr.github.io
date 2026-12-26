@@ -1,5 +1,7 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro'; import PageHero from '../components/PageHero.astro'; import ProjectCard from '../components/ProjectCard.astro'; import { getCollection } from 'astro:content';
+import MarkdownPage from '../components/MarkdownPage.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getCollection } from 'astro:content';
 const projects = await getCollection('research');
 ---
-<BaseLayout title="Research"><PageHero eyebrow="Research" title="Questions worth investigating." intro="Research entries are powered by Markdown, so adding a new project is as simple as creating a file in src/content/research." /><section class="mx-auto max-w-6xl px-6 py-16"><div class="grid gap-5 md:grid-cols-2">{projects.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={[project.data.status, ...project.data.tags]} href={`/research/${project.id}`} />)}</div></section></BaseLayout>
+<MarkdownPage page="research"><section class="mx-auto max-w-6xl px-6 pb-16"><div class="grid gap-5 md:grid-cols-2">{projects.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={[project.data.status, ...project.data.tags]} href={`${import.meta.env.BASE_URL}research/${project.id}/`} />)}</div></section></MarkdownPage>

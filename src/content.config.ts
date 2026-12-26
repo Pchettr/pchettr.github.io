@@ -21,4 +21,9 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { research, projects };
+const pages = defineCollection({
+  loader: glob({ base: './src/content/pages', pattern: '**/*.md' }),
+  schema: z.object({ title: z.string(), eyebrow: z.string().optional(), heading: z.string(), intro: z.string() }),
+});
+
+export const collections = { research, projects, pages };

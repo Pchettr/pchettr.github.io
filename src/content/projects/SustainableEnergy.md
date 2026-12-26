@@ -1,5 +1,5 @@
 ---
-title: "Example engineering project"
+title: "Sustainable Energy Club"
 summary: "A placeholder project showing how to create a detailed project page."
 tags: ["Engineering", "Prototype"]
 ---

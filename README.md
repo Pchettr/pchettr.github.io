@@ -16,7 +16,9 @@ Open the local address Astro prints (normally `http://localhost:4321`). Run `npm
 ```text
 src/
   components/     Shared navigation, footer, page hero, and project card
-  content/        Markdown-driven research entries
+  content/pages/  Markdown content for the eight main pages
+  content/projects/  Markdown engineering projects
+  content/research/  Markdown research projects
   layouts/        Shared page shell and metadata
   pages/          File-based routes for every portfolio section
   styles/         Global Tailwind import and design tokens
@@ -26,6 +28,10 @@ public/           Static assets (add a resume PDF here)
 ## Adding research
 
 Create a Markdown file in `src/content/research/` using the frontmatter in `example-project.md`. The Research page and its individual static route will be generated automatically.
+
+## Editing pages
+
+Edit the corresponding Markdown file in `src/content/pages/` (for example, `index.md` for Home or `about.md` for About). The fields between the opening `---` lines set the page title, eyebrow, heading, and introduction; the Markdown below them is the page body. Use ordinary Markdown headings, lists, links, and images. Place an image alongside the Markdown file and reference it with `![Description](./image.jpg)`. The project and research listings are generated from their respective content folders, following the page text. Shared navigation and layout are still managed in `src/components/` and `src/layouts/`.
 
 ## Adding engineering projects
 
