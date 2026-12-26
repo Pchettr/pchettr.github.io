@@ -12,9 +12,7 @@ Replace this text with the problem your project addresses and what you built.
 
 Describe your design, tools, experiments, and decisions here. Add as many sections as you need.
 
-<!-- To add an image, place it beside this file and remove the comment markers:
-![Describe what the image shows](./your-image.jpg)
--->
+Add an image of the project here when one is available. See the README for image syntax.
 
 ## Results and next steps
 

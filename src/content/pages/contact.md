@@ -2,11 +2,12 @@
 title: Contact
 eyebrow: Contact
 heading: Let’s connect.
-intro: Get in touch about collaborations, opportunities, and shared interests.
+intro: I'd love to hear from you!
 ---
 
-## Pratyush Chettri
+## Links
 
-Add your professional email address and relevant profile links here.
+Email me at: [pratyushchettr@gmail.com](mailto:pratyushchettr@gmail.com)
 
-[you@example.com](mailto:you@example.com)
+[LinkedIn](https://www.linkedin.com/in/pratyushchettri/)
+

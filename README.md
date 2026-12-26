@@ -33,9 +33,23 @@ Create a Markdown file in `src/content/research/` using the frontmatter in `exam
 
 Edit the corresponding Markdown file in `src/content/pages/` (for example, `index.md` for Home or `about.md` for About). The fields between the opening `---` lines set the page title, eyebrow, heading, and introduction; the Markdown below them is the page body. Use ordinary Markdown headings, lists, links, and images. Place an image alongside the Markdown file and reference it with `![Description](./image.jpg)`. The project and research listings are generated from their respective content folders, following the page text. Shared navigation and layout are still managed in `src/components/` and `src/layouts/`.
 
+The home page also displays up to three engineering and three research cards, selected alphabetically by title from those same Markdown folders. Edit the project files to change their cards.
+
 ## Adding engineering projects
 
 Copy `src/content/projects/example-project.md`, give the copy a descriptive filename, and edit its title, summary, tags, and Markdown sections. Each file automatically appears on the Engineering Projects page and gets its own scrollable page. To add images, place them beside the Markdown file and use `![Description](./image.jpg)` in its body. You can add as many paragraphs, headings, and images as you need. Delete the example once you have your own projects.
+
+To control image size and alignment, wrap the Markdown image in a div, with blank lines around the image:
+
+```md
+<div class="image-right image-medium">
+
+![Description](./image.jpg)
+
+</div>
+```
+
+Use `image-left` or `image-right`, and `image-small`, `image-medium`, or `image-large`. On narrow screens, images stay within the page instead of floating beside text. Keep the Markdown image syntax so Astro can process the file.
 
 ## GitHub Pages
 

@@ -1,6 +1,6 @@
 ---
-title: Engineering & Research Portfolio
-eyebrow: Engineering · Research · Impact
+title: Portfolio
+eyebrow: Materials Science & Engineering · Physics · Impact
 heading: Building thoughtful systems and pursuing useful questions.
 intro: A home for technical projects, research directions, writing, and the work in progress behind them.
 ---
