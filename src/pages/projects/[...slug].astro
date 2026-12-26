@@ -1,0 +1,20 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({ params: { slug: project.id }, props: { project } }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+---
+<BaseLayout title={project.data.title} description={project.data.summary}>
+  <article class="mx-auto max-w-3xl px-6 py-16">
+    <a href={`${import.meta.env.BASE_URL}projects/`} class="text-sm font-bold text-accent hover:text-accent-deep">All engineering projects</a>
+    <h1 class="mt-6 font-serif text-4xl font-bold sm:text-5xl">{project.data.title}</h1>
+    <p class="mt-5 text-lg leading-8 text-muted">{project.data.summary}</p>
+    <div class="project-content mt-10"><Content /></div>
+  </article>
+</BaseLayout>

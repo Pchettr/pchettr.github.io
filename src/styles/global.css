@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #10233d;
+  --color-muted: #52657c;
+  --color-surface: #f5f8fc;
+  --color-paper: #ffffff;
+  --color-line: #dce5f0;
+  --color-accent: #167a8b;
+  --color-accent-deep: #0f5967;
+  --font-sans: "Inter", "Aptos", "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+
+@layer components {
+  .project-content { @apply text-ink leading-8; }
+  .project-content h2 { @apply mt-10 mb-4 font-serif text-2xl font-bold; }
+  .project-content h3 { @apply mt-8 mb-3 font-serif text-xl font-bold; }
+  .project-content p, .project-content ul, .project-content ol { @apply my-4; }
+  .project-content ul { @apply list-disc pl-6; }
+  .project-content ol { @apply list-decimal pl-6; }
+  .project-content img { @apply my-6 h-auto max-w-full rounded-lg; }
+  .project-content a { @apply text-accent underline; }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-surface text-ink antialiased; }
+  a { @apply transition-colors; }
+  :focus-visible { @apply outline-2 outline-offset-3 outline-accent; }
+}

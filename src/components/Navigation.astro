@@ -1,0 +1,28 @@
+---
+const links = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/research', label: 'Research' },
+  { href: '/projects', label: 'Engineering' },
+  { href: '/publications', label: 'Publications' },
+  { href: '/honors', label: 'Honors' },
+  { href: '/resume', label: 'CV' },
+  { href: '/contact', label: 'Contact' },
+];
+const { pathname } = new URL(Astro.request.url);
+---
+
+<header class="border-b border-line bg-paper/90 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+    <a href="/" class="font-serif text-xl font-bold tracking-tight text-ink">Pratyush Chettri<span class="text-accent">.</span></a>
+    <details class="relative lg:hidden">
+      <summary class="cursor-pointer list-none rounded-md border border-line px-3 py-2 text-sm font-semibold">Menu</summary>
+      <nav class="absolute right-0 z-10 mt-2 w-52 rounded-lg border border-line bg-paper p-2 shadow-lg" aria-label="Mobile navigation">
+        {links.map((link) => <a href={link.href} class:list={["block rounded-md px-3 py-2 text-sm", pathname === link.href ? "bg-surface font-semibold text-accent" : "hover:bg-surface"]}>{link.label}</a>)}
+      </nav>
+    </details>
+    <nav class="hidden items-center gap-5 lg:flex" aria-label="Primary navigation">
+      {links.map((link) => <a href={link.href} class:list={["text-sm font-medium", pathname === link.href ? "text-accent" : "text-muted hover:text-ink"]}>{link.label}</a>)}
+    </nav>
+  </div>
+</header>
