@@ -25,6 +25,7 @@
   .project-content .image-small { width: min(100%, 240px); }
   .project-content .image-medium { width: min(100%, 400px); }
   .project-content .image-large { width: min(100%, 600px); }
+  .project-content .image-center { margin-inline: auto; }
   @media (min-width: 640px) {
     .project-content .image-right { float: right; margin-left: 1.5rem; }
     .project-content .image-left { float: left; margin-right: 1.5rem; }

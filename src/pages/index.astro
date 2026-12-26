@@ -12,11 +12,11 @@ const research = (await getCollection('research')).sort((a, b) => a.data.title.l
       <div><p class="text-sm font-bold uppercase tracking-[0.16em] text-accent">Selected work</p><h2 class="mt-2 font-serif text-3xl font-bold">Engineering projects</h2></div>
       <a href={`${import.meta.env.BASE_URL}projects/`} class="text-sm font-bold text-accent hover:text-accent-deep">All engineering projects</a>
     </div>
-    <div class="mt-8 grid gap-5 md:grid-cols-3">{engineering.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={project.data.tags} href={`${import.meta.env.BASE_URL}projects/${project.id}/`} />)}</div>
+    <div class="mt-8 grid gap-5 md:grid-cols-3">{engineering.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={project.data.tags} image={project.data.previewImage} imageAlt={project.data.previewAlt} href={`${import.meta.env.BASE_URL}projects/${project.id}/`} />)}</div>
     <div class="mt-16 flex flex-wrap items-end justify-between gap-4">
       <h2 class="font-serif text-3xl font-bold">Research projects</h2>
       <a href={`${import.meta.env.BASE_URL}research/`} class="text-sm font-bold text-accent hover:text-accent-deep">All research projects</a>
     </div>
-    <div class="mt-8 grid gap-5 md:grid-cols-3">{research.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={[project.data.status, ...project.data.tags]} href={`${import.meta.env.BASE_URL}research/${project.id}/`} />)}</div>
+    <div class="mt-8 grid gap-5 md:grid-cols-3">{research.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={[project.data.status, ...project.data.tags]} image={project.data.previewImage} imageAlt={project.data.previewAlt} href={`${import.meta.env.BASE_URL}research/${project.id}/`} />)}</div>
   </section>
 </MarkdownPage>

@@ -16,7 +16,7 @@ Open the local address Astro prints (normally `http://localhost:4321`). Run `npm
 ```text
 src/
   components/     Shared navigation, footer, page hero, and project card
-  content/pages/  Markdown content for the eight main pages
+  content/pages/  Markdown content for the main pages
   content/projects/  Markdown engineering projects
   content/research/  Markdown research projects
   layouts/        Shared page shell and metadata
@@ -39,6 +39,8 @@ The home page also displays up to three engineering and three research cards, se
 
 Copy `src/content/projects/example-project.md`, give the copy a descriptive filename, and edit its title, summary, tags, and Markdown sections. Each file automatically appears on the Engineering Projects page and gets its own scrollable page. To add images, place them beside the Markdown file and use `![Description](./image.jpg)` in its body. You can add as many paragraphs, headings, and images as you need. Delete the example once you have your own projects.
 
+For a card preview image, add `previewImage: "./folder/image.jpg"` and `previewAlt: "Description of the image"` between the opening `---` lines in a project or research Markdown file. The path is relative to that Markdown file. Both fields are optional; entries without an image retain a text-only card. Preview images are cropped to fit the card.
+
 To control image size and alignment, wrap the Markdown image in a div, with blank lines around the image:
 
 ```md
@@ -49,7 +51,7 @@ To control image size and alignment, wrap the Markdown image in a div, with blan
 </div>
 ```
 
-Use `image-left` or `image-right`, and `image-small`, `image-medium`, or `image-large`. On narrow screens, images stay within the page instead of floating beside text. Keep the Markdown image syntax so Astro can process the file.
+Use `image-left`, `image-right`, or `image-center`, and `image-small`, `image-medium`, or `image-large`. On narrow screens, images stay within the page instead of floating beside text. Keep the Markdown image syntax so Astro can process the file.
 
 ## GitHub Pages
 
