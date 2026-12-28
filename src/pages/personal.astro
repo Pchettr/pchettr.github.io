@@ -1,0 +1,7 @@
+---
+import MarkdownPage from '../components/MarkdownPage.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getCollection } from 'astro:content';
+const projects = await getCollection('personal');
+---
+<MarkdownPage page="personal"><section class="mx-auto max-w-6xl px-6 pb-16"><div class="grid gap-5 md:grid-cols-2">{projects.map((project) => <ProjectCard title={project.data.title} description={project.data.summary} tags={project.data.tags} image={project.data.previewImage} imageAlt={project.data.previewAlt} href={`${import.meta.env.BASE_URL}personal/${project.id}/`} />)}</div></section></MarkdownPage>

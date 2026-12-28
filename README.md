@@ -19,6 +19,7 @@ src/
   content/pages/  Markdown content for the main pages
   content/projects/  Markdown engineering projects
   content/research/  Markdown research projects
+  content/personal/  Markdown personal projects and activities
   layouts/        Shared page shell and metadata
   pages/          File-based routes for every portfolio section
   styles/         Global Tailwind import and design tokens
@@ -33,7 +34,15 @@ Create a Markdown file in `src/content/research/` using the frontmatter in `exam
 
 Edit the corresponding Markdown file in `src/content/pages/` (for example, `index.md` for Home or `about.md` for About). The fields between the opening `---` lines set the page title, eyebrow, heading, and introduction; the Markdown below them is the page body. Use ordinary Markdown headings, lists, links, and images. Place an image alongside the Markdown file and reference it with `![Description](./image.jpg)`. The project and research listings are generated from their respective content folders, following the page text. Shared navigation and layout are still managed in `src/components/` and `src/layouts/`.
 
-The home page also displays up to three engineering and three research cards, selected alphabetically by title from those same Markdown folders. Edit the project files to change their cards.
+The home page also displays up to three cards from each of the engineering, research, and personal collections, selected alphabetically by title. Edit the project files to change their cards.
+
+The home introduction is controlled by `eyebrow`, `heading`, and `intro` in `src/content/pages/index.md`. To replace the portrait placeholder, put a photo next to that file and add `portrait: "./your-photo.jpg"` and `portraitAlt: "A description of the photo"` to its frontmatter.
+
+The introduction slideshow uses the `slideshow` list in `src/content/pages/index.md`. Add or remove entries with an `image` path relative to that file and an `alt` description. The first image appears first; images advance every five seconds. Visitors can use the controls to move between images or pause playback. If the slideshow list is empty, the existing `portrait` field is used instead.
+
+## Adding personal projects and activities
+
+Copy `src/content/personal/example-activity.md` and edit its title, summary, tags, and body. Each file gets a card and its own page. Images and optional `previewImage` / `previewAlt` fields work just as they do for engineering projects. Edit `src/content/pages/personal.md` to change the introduction on the listing page.
 
 ## Adding engineering projects
 

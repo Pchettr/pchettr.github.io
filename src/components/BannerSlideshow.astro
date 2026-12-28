@@ -1,0 +1,41 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+interface Props { slides: { image: ImageMetadata; alt: string }[] }
+const { slides } = Astro.props;
+---
+<div class="banner-slideshow" data-slideshow aria-label="Introduction photos">
+  {slides.length ? <div class="banner-slideshow__stage">
+    {slides.map((slide, index) => <div class="banner-slideshow__slide" data-slide data-position={index === 0 ? 'center' : index === 1 ? 'next' : index === slides.length - 1 ? 'previous' : 'hidden'} aria-hidden={index !== 0 ? 'true' : 'false'}><Image src={slide.image} alt={slide.alt} class="h-full w-full object-cover" /></div>)}
+  </div> : <div class="banner-slideshow__empty">Add photos to your introduction</div>}
+  {slides.length > 1 && <div class="banner-slideshow__controls" aria-label="Slideshow controls"><button type="button" data-previous aria-label="Previous photo">‹</button><span data-count aria-live="polite">1 / {slides.length}</span><button type="button" data-next aria-label="Next photo">›</button><button type="button" data-pause aria-label="Pause slideshow">Pause</button></div>}
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-slideshow]').forEach((carousel) => {
+    const slides = Array.from(carousel.querySelectorAll<HTMLElement>('[data-slide]'));
+    if (slides.length < 2) return;
+    const count = carousel.querySelector<HTMLElement>('[data-count]');
+    const pause = carousel.querySelector<HTMLButtonElement>('[data-pause]');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let current = 0;
+    let paused = reduced.matches;
+    let timer: ReturnType<typeof setInterval> | undefined;
+    const show = () => {
+      slides.forEach((slide, index) => {
+        const position = index === current ? 'center' : index === (current + 1) % slides.length ? 'next' : index === (current - 1 + slides.length) % slides.length ? 'previous' : 'hidden';
+        slide.dataset.position = position;
+        slide.setAttribute('aria-hidden', String(index !== current));
+      });
+      if (count) count.textContent = `${current + 1} / ${slides.length}`;
+    };
+    const restart = () => {
+      clearInterval(timer);
+      if (!paused) timer = setInterval(() => { current = (current + 1) % slides.length; show(); }, 5000);
+      if (pause) { pause.textContent = paused ? 'Play' : 'Pause'; pause.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow'); }
+    };
+    carousel.querySelector('[data-previous]')?.addEventListener('click', () => { current = (current - 1 + slides.length) % slides.length; show(); restart(); });
+    carousel.querySelector('[data-next]')?.addEventListener('click', () => { current = (current + 1) % slides.length; show(); restart(); });
+    pause?.addEventListener('click', () => { paused = !paused; restart(); });
+    show(); restart();
+  });
+</script>

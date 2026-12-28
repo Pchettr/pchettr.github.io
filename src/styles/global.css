@@ -12,7 +12,29 @@
   --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-ink: #e7eef7;
+  --color-muted: #b4c3d5;
+  --color-surface: #101c2b;
+  --color-paper: #192a3c;
+  --color-line: #384d62;
+  --color-accent: #70d4dd;
+  --color-accent-deep: #a0e7ed;
+}
+
 @layer components {
+  .banner-slideshow { min-width: 0; }
+  .banner-slideshow__stage { position: relative; height: 19rem; overflow: hidden; }
+  .banner-slideshow__slide { position: absolute; top: 50%; left: 50%; width: 65%; height: 85%; overflow: hidden; border: 1px solid var(--color-line); border-radius: 1rem; opacity: 0; transform: translate(-50%, -50%) scale(.7); transition: transform .65s ease, opacity .65s ease, filter .65s ease; }
+  .banner-slideshow__slide[data-position="center"] { z-index: 2; opacity: 1; transform: translate(-50%, -50%) scale(1); box-shadow: 0 12px 30px #0003; }
+  .banner-slideshow__slide[data-position="previous"] { z-index: 1; opacity: .55; filter: brightness(.75); transform: translate(-110%, -50%) scale(.75); }
+  .banner-slideshow__slide[data-position="next"] { z-index: 1; opacity: .55; filter: brightness(.75); transform: translate(10%, -50%) scale(.75); }
+  .banner-slideshow__empty { display: grid; min-height: 16rem; place-items: center; border: 1px solid var(--color-line); border-radius: 1rem; color: var(--color-muted); }
+  .banner-slideshow__controls { display: flex; align-items: center; justify-content: center; gap: 1rem; color: var(--color-muted); font-size: .875rem; }
+  .banner-slideshow__controls button { min-width: 2rem; min-height: 2rem; cursor: pointer; border-radius: .35rem; }
+  .banner-slideshow__controls button:hover { color: var(--color-accent); }
+  @media (prefers-reduced-motion: reduce) { .banner-slideshow__slide { transition: none; } }
   .project-content { @apply text-ink leading-8; }
   .project-content h2 { @apply mt-10 mb-4 font-serif text-2xl font-bold; }
   .project-content h3 { @apply mt-8 mb-3 font-serif text-xl font-bold; }

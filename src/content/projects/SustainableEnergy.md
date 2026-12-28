@@ -3,7 +3,7 @@ title: 3.2kW Solar Power Mini Grid
 summary: Powering an Analog Astronaut Habitat in a Shipping Container
 previewImage: "./SustainableEnergy/SEC_PowerGrid_selfie.jpg"
 previewAlt: "Solar power mini grid project"
-tags: []
+tags:
 ---
 <div class="image-left image-medium">
 

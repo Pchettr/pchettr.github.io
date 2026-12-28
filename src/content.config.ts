@@ -7,7 +7,7 @@ const research = defineCollection({
     title: z.string(),
     summary: z.string(),
     status: z.enum(['ongoing', 'completed', 'planned']).default('planned'),
-    tags: z.array(z.string()).default([]),
+    tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
     date: z.coerce.date().optional(),
     previewImage: image().optional(),
     previewAlt: z.string().default(''),
@@ -19,7 +19,18 @@ const projects = defineCollection({
   schema: ({ image }) => z.object({
     title: z.string(),
     summary: z.string(),
-    tags: z.array(z.string()).default([]),
+    tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
+    previewImage: image().optional(),
+    previewAlt: z.string().default(''),
+  }),
+});
+
+const personal = defineCollection({
+  loader: glob({ base: './src/content/personal', pattern: '**/*.md' }),
+  schema: ({ image }) => z.object({
+    title: z.string(),
+    summary: z.string(),
+    tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
     previewImage: image().optional(),
     previewAlt: z.string().default(''),
   }),
@@ -27,7 +38,7 @@ const projects = defineCollection({
 
 const pages = defineCollection({
   loader: glob({ base: './src/content/pages', pattern: '**/*.md' }),
-  schema: z.object({ title: z.string(), eyebrow: z.string().optional(), heading: z.string(), intro: z.string() }),
+  schema: ({ image }) => z.object({ title: z.string(), eyebrow: z.string().nullish().transform((value) => value ?? undefined), heading: z.string().nullish().transform((value) => value ?? ''), intro: z.string().nullish().transform((value) => value ?? ''), portrait: image().optional(), portraitAlt: z.string().default(''), slideshow: z.array(z.object({ image: image(), alt: z.string() })).default([]) }),
 });
 
-export const collections = { research, projects, pages };
+export const collections = { research, projects, personal, pages };
