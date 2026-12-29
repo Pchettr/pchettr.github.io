@@ -3,14 +3,12 @@ title: Portfolio
 eyebrow: Hello, I'm
 heading: Pratyush Chettri
 intro: I'm interested in materials science, engineering, and physics. Welcome to a collection of my projects, research, and interests.
-portrait: "../projects/PURPL/Purpl_vacuumChamber.jpg"
-portraitAlt: "Vacuum chamber used for the PURPL project"
 slideshow:
-  - image: "../projects/PURPL/Purpl_vacuumChamber.jpg"
-    alt: "PURPL vacuum chamber"
-  - image: "../projects/PURPL/Purpl_plasma.png"
-    alt: "Plasma in the PURPL project"
-  - image: "../projects/SustainableEnergy/SEC_PowerGrid_container.jpg"
+  - image: "../pages/Images/HeadShot_outdoor.jpeg"
+    alt: "Portrait"
+  - image: "../pages/Images/TMS_SD_Poster.jpg"
+    alt: "Poster Presentation at TMS 2026"
+  - image: "../projects/SustainableEnergy/SEC_PowerGrid_selfie.jpg"
     alt: "Solar power mini grid project"
 ---
 	

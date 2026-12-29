@@ -1,0 +1,1 @@
+There's a lot you 'unlock' as a materials science student as you take more courses. After materials thermodynamics, I could suddenly follow along with a whole lot of geology. 

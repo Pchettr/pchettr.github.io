@@ -2,14 +2,14 @@
 import { getEntry, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from './PageHero.astro';
-interface Props { page: string; showHero?: boolean; }
+interface Props { page: string; showHero?: boolean; showPortrait?: boolean; }
 const entry = await getEntry('pages', Astro.props.page);
 if (!entry) throw new Error(`Missing page content: ${Astro.props.page}`);
 const { Content } = await render(entry);
 ---
 <BaseLayout title={entry.data.title} description={entry.data.intro}>
   <slot name="banner" />
-  {Astro.props.showHero !== false && <PageHero eyebrow={entry.data.eyebrow} title={entry.data.heading} intro={entry.data.intro} />}
+  {Astro.props.showHero !== false && <PageHero eyebrow={entry.data.eyebrow} title={entry.data.heading} intro={entry.data.intro} portrait={Astro.props.showPortrait ? entry.data.portrait : undefined} portraitAlt={entry.data.portraitAlt} />}
   <section class="mx-auto max-w-3xl px-6 py-12"><div class="project-content"><Content /></div></section>
   <slot />
 </BaseLayout>

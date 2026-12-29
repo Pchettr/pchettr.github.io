@@ -6,6 +6,7 @@ const research = defineCollection({
   schema: ({ image }) => z.object({
     title: z.string(),
     summary: z.string(),
+    dates: z.string().nullish(),
     status: z.enum(['ongoing', 'completed', 'planned']).default('planned'),
     tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
     date: z.coerce.date().optional(),
@@ -19,6 +20,7 @@ const projects = defineCollection({
   schema: ({ image }) => z.object({
     title: z.string(),
     summary: z.string(),
+    dates: z.string().nullish(),
     tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
     previewImage: image().optional(),
     previewAlt: z.string().default(''),
@@ -30,6 +32,7 @@ const personal = defineCollection({
   schema: ({ image }) => z.object({
     title: z.string(),
     summary: z.string(),
+    dates: z.string().nullish(),
     tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
     previewImage: image().optional(),
     previewAlt: z.string().default(''),

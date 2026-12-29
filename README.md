@@ -30,6 +30,8 @@ public/           Static assets (add a resume PDF here)
 
 Create a Markdown file in `src/content/research/` using the frontmatter in `example-project.md`. The Research page and its individual static route will be generated automatically.
 
+For research, engineering, and personal projects, you can add an optional date range in the frontmatter, for example `dates: "May 2025 - July 2026"` or `dates: "May 2025 - Present"`. It appears below the project summary. Leave it out if you do not want dates shown.
+
 ## Editing pages
 
 Edit the corresponding Markdown file in `src/content/pages/` (for example, `index.md` for Home or `about.md` for About). The fields between the opening `---` lines set the page title, eyebrow, heading, and introduction; the Markdown below them is the page body. Use ordinary Markdown headings, lists, links, and images. Place an image alongside the Markdown file and reference it with `![Description](./image.jpg)`. The project and research listings are generated from their respective content folders, following the page text. Shared navigation and layout are still managed in `src/components/` and `src/layouts/`.
