@@ -10,11 +10,14 @@ const links = [
   { href: '/resume', label: 'CV' },
 ];
 const { pathname } = new URL(Astro.request.url);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const urlFor = (path: string) => `${base}${path}`;
+const active = (path: string) => pathname.replace(/\/$/, '') === urlFor(path).replace(/\/$/, '');
 ---
 
 <header class="border-b border-line bg-paper/90 backdrop-blur">
   <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-    <a href="/" class="font-serif text-xl font-bold tracking-tight text-ink">Pratyush Chettri<span class="text-accent">.</span></a>
+    <a href={urlFor('/')} class="font-serif text-xl font-bold tracking-tight text-ink">Pratyush Chettri<span class="text-accent">.</span></a>
     <div class="ml-auto flex items-center gap-2 lg:order-last lg:ml-5">
       <button type="button" id="theme-toggle" aria-label="Switch color theme" title="Switch color theme" class="rounded p-1 text-muted hover:text-accent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg></button>
       <a href="mailto:pratyushchettr@gmail.com" aria-label="Email Pratyush Chettri" title="Email" class="rounded p-1 text-muted hover:text-accent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg></a>
@@ -23,11 +26,11 @@ const { pathname } = new URL(Astro.request.url);
     <details class="relative ml-3 lg:hidden">
       <summary class="cursor-pointer list-none rounded-md border border-line px-3 py-2 text-sm font-semibold">Menu</summary>
       <nav class="absolute right-0 z-10 mt-2 w-52 rounded-lg border border-line bg-paper p-2 shadow-lg" aria-label="Mobile navigation">
-        {links.map((link) => <a href={link.href} class:list={["block rounded-md px-3 py-2 text-sm", pathname === link.href ? "bg-surface font-semibold text-accent" : "hover:bg-surface"]}>{link.label}</a>)}
+        {links.map((link) => <a href={urlFor(link.href)} aria-current={active(link.href) ? 'page' : undefined} class:list={["block rounded-md px-3 py-2 text-sm", active(link.href) ? "bg-surface font-semibold text-accent" : "hover:bg-surface"]}>{link.label}</a>)}
       </nav>
     </details>
     <nav class="hidden items-center gap-5 lg:flex" aria-label="Primary navigation">
-      {links.map((link) => <a href={link.href} class:list={["text-sm font-medium", pathname === link.href ? "text-accent" : "text-muted hover:text-ink"]}>{link.label}</a>)}
+      {links.map((link) => <a href={urlFor(link.href)} aria-current={active(link.href) ? 'page' : undefined} class:list={["text-sm font-medium", active(link.href) ? "text-accent" : "text-muted hover:text-ink"]}>{link.label}</a>)}
     </nav>
   </div>
 </header>

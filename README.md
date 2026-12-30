@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open the local address Astro prints (normally `http://localhost:4321`). Run `npm run build` to generate the static production site and `npm run preview` to inspect that build locally.
+Open the local address Astro prints (normally `http://localhost:4321/PersonalWebsite/`). Run `npm run build` to generate the static production site and `npm run preview` to inspect that build locally.
 
 ## Structure
 
@@ -66,4 +66,4 @@ Use `image-left`, `image-right`, or `image-center`, and `image-small`, `image-me
 
 ## GitHub Pages
 
-The site builds as static output. The included workflow deploys it when changes are pushed to `main`. Before enabling GitHub Pages, set the repository's Pages source to **GitHub Actions**, and replace `PersonalWebsite` in `astro.config.mjs` if the repository name changes. Optionally set a `SITE_URL` repository variable to your canonical `https://<username>.github.io` URL.
+The site builds as static output at `https://pratyushgalactic.github.io/PersonalWebsite/`. The included Astro workflow deploys pushes to `main` through GitHub Actions. If the username or repository name changes, update `site` and `base` in `astro.config.mjs`. For documents placed in `public/`, link to `/PersonalWebsite/filename.pdf` in Markdown; files in `public/` are published as-is. Images referenced relative to Markdown files are processed by Astro.
