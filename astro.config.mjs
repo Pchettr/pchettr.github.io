@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   output: 'static',
   site: 'https://pchettr.github.io',
-  base: '/PersonalWebsite',
+  base: '/',
   trailingSlash: 'always',
   vite: {
     plugins: [tailwindcss()]
