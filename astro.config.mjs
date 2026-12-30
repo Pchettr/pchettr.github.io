@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 // https://astro.build/config
 export default defineConfig({
   output: 'static',
-  site: 'https://pratyushgalactic.github.io',
+  site: 'https://pchettr.github.io',
   base: '/PersonalWebsite',
   trailingSlash: 'always',
   vite: {

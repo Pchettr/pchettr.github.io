@@ -66,4 +66,4 @@ Use `image-left`, `image-right`, or `image-center`, and `image-small`, `image-me
 
 ## GitHub Pages
 
-The site builds as static output at `https://pratyushgalactic.github.io/PersonalWebsite/`. The included Astro workflow deploys pushes to `main` through GitHub Actions. If the username or repository name changes, update `site` and `base` in `astro.config.mjs`. For documents placed in `public/`, link to `/PersonalWebsite/filename.pdf` in Markdown; files in `public/` are published as-is. Images referenced relative to Markdown files are processed by Astro.
+The site builds as static output at `https://pchettr.github.io/PersonalWebsite/`. The included Astro workflow deploys pushes to `main` through GitHub Actions. If the username or repository name changes, update `site` and `base` in `astro.config.mjs`. For documents placed in `public/`, link to `/PersonalWebsite/filename.pdf` in Markdown; files in `public/` are published as-is. Images referenced relative to Markdown files are processed by Astro.
