@@ -2,7 +2,7 @@
 title: 2-D Nanomaterial Synthesis
 summary: MXenes and MAX phases with LMSL
 status: completed
-previewImage: "./MXene/Mxene_ppe.jpg"
+previewImage: "./MXene/MXene_ppe.jpg"
 previewAlt: "Wearing PPE next to fume hood"
 dates: Jan 2025 - Present
 tags: []
@@ -50,7 +50,7 @@ I spent the first semester getting familiar with MXene synthesis.
 
 <div class="image-left image-medium">
 
-![Wearing HF PPE](./MXene/Mxene_ppe.jpg "Me wearing PPE appropriate for HF next to the fume hood.")
+![Wearing HF PPE](./MXene/MXene_ppe.jpg "Me wearing PPE appropriate for HF next to the fume hood.")
 
 </div>
 
