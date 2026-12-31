@@ -1,8 +1,6 @@
 ---
 title: Resume / CV
 eyebrow: Resume / CV
-heading: Experience at a glance.
-intro: A summary of experience and qualifications.
+heading: 
+intro: Coming soon.
 ---
-
-Resume / CV coming soon.

@@ -8,7 +8,7 @@ tags:
 ---
 <div class="image-left image-medium">
 
-![Solar power mini grid project](./SustainableEnergy/SEC_PowerGrid_container.jpg)
+![Solar power mini grid project](./SustainableEnergy/SEC_PowerGrid_container.jpg "Solar power mini grid project")
 
 </div>
 

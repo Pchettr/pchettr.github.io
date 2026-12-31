@@ -42,7 +42,7 @@ Then I read the [guide](https://crystalverse.com/grow-alum-crystals-at-home/) by
 
 You can see some seed crystals I grew in a petri dish here on the right. 
 
-The growth process has a lot of materials science principles at work. The saturated solution in equilibrium with the solid crystals is a phase equilibrium problem. As the water evaporates, the concentration rises, which causes it to solidify. 
+The crystal growing process has many materials science principles at work. The saturated solution in phase equilibrium with the solid. As water evaporates, the concentration of the solution rises and it becomes energetically favorable for the dissolved alum to leave the solution phase. The newly formed solid phase prefers to deposit onto existing crystal surfaces and grow them rather than overcome the energy barrier to nucleate a new crystal. 
 
 
 
@@ -58,8 +58,7 @@ On the left here are some seed crystals which I placed in a cupboard with satura
 
 <div class="image-right image-medium">
 
-![Solar power mini grid project](./Crystal/crystal_tissue.jpg)
+![Solar power mini grid project](./Crystal/crystal_tissue.jpg "Another few seed crystals and a grown crystal.")
 
 </div>
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-Another few seed crystals and grown crystal.
+

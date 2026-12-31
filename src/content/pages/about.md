@@ -1,8 +1,8 @@
 ---
 title: About
 eyebrow: About
-heading: A Materials Science Student 
-intro: Material science, physics, 
+heading: Who am I?
+intro: Materials Engineering @ Purdue University
 portrait: "../pages/Images/HeadShot_outdoor.jpeg"
 portraitAlt: "portrait image"
 ---

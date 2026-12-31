@@ -7,7 +7,7 @@ const research = defineCollection({
     title: z.string(),
     summary: z.string(),
     dates: z.string().nullish(),
-    status: z.enum(['ongoing', 'completed', 'planned']).default('planned'),
+    status: z.enum(['ongoing', 'in progress', 'completed', 'planned']).default('planned'),
     tags: z.array(z.string()).nullish().transform((tags) => tags ?? []),
     date: z.coerce.date().optional(),
     previewImage: image().optional(),

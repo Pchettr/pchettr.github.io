@@ -42,6 +42,10 @@
   .project-content ul { @apply list-disc pl-6; }
   .project-content ol { @apply list-decimal pl-6; }
   .project-content img { @apply my-6 h-auto max-w-full rounded-lg; }
+  .project-content figure { @apply my-6; }
+  .project-content figure img { @apply my-0; }
+  .project-content figcaption { @apply mt-2 text-sm leading-6 text-muted; }
+  .project-content .katex-display { overflow-x: auto; overflow-y: hidden; padding-block: .25rem; }
   .project-content a { @apply text-accent underline; }
   .project-content::after { content: ""; display: block; clear: both; }
   .project-content .image-small { width: min(100%, 240px); }
@@ -52,6 +56,10 @@
     .project-content .image-right { float: right; margin-left: 1.5rem; }
     .project-content .image-left { float: left; margin-right: 1.5rem; }
   }
+  .project-content .image-inline { float: none; clear: both; }
+  .project-content .image-inline.image-left { float: none; margin-left: 0; margin-right: auto; }
+  .project-content .image-inline.image-right { float: none; margin-left: auto; margin-right: 0; }
+  .project-content .image-inline.image-center { float: none; margin-inline: auto; }
 }
 
 @layer base {

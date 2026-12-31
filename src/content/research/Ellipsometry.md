@@ -1,12 +1,10 @@
 ---
 title: Agentic Ellipsometry Data Analysis
 summary: Coming soon...
-status: completed
-dates: Jan 2025 - Present
+status: in progress
+dates: May 2026 - Present
 tags: []
 ---
-
-[Anasori Lab Website](https://www.babakanasori.com/)
 
 
 
