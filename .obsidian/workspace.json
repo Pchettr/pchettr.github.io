@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "src/content/pages/publications.md",
+                "file": "src/content/pages/about.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "publications"
+              "title": "about"
             }
           }
         ],
@@ -211,6 +211,7 @@
   },
   "active": "85cd9c65e7f5a212",
   "lastOpenFiles": [
+    "src/content/pages/publications.md",
     "src/content/pages/honors.md",
     "dist/_astro/Mxene_ppe.DoN-57hb_2lqcvI.webp",
     "dist/resume/index.html",
@@ -255,7 +256,6 @@
     "node_modules/micromark-extension-math/node_modules/commander/Readme.md",
     "node_modules/katex/node_modules/commander/Readme.md",
     "node_modules/katex/contrib/mhchem/README.md",
-    "node_modules/katex/contrib/mathtex-script-type/README.md",
-    "node_modules/katex/contrib/copy-tex/README.md"
+    "node_modules/katex/contrib/mathtex-script-type/README.md"
   ]
 }
