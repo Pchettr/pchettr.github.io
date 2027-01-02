@@ -12,8 +12,4 @@ slideshow:
     alt: "Solar power mini grid project"
 ---
 	
-## Current focus
 
-A space for work that connects rigorous inquiry with practical engineering.
-
-Replace this note with your current research theme or professional focus.

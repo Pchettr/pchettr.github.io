@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "src/content/pages/about.md",
+                "file": "src/content/pages/index.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "about"
+              "title": "index"
             }
           }
         ],
@@ -211,9 +211,9 @@
   },
   "active": "85cd9c65e7f5a212",
   "lastOpenFiles": [
-    "src/content/pages/publications.md",
-    "src/content/pages/honors.md",
-    "dist/_astro/Mxene_ppe.DoN-57hb_2lqcvI.webp",
+    "src/content/pages/about.md",
+    "dist/_astro/MXene_ppe.DoN-57hb_Z1sMs7A.webp",
+    "dist/index.html",
     "dist/resume/index.html",
     "dist/resume",
     "dist/research/mxenes/index.html",
@@ -223,19 +223,19 @@
     "dist/research/ellipsometry",
     "dist/research",
     "dist/publications/index.html",
-    "dist/publications",
-    "dist/_astro/SEC_PowerGrid_tiled.BUlFHKH1.png",
-    "dist/_astro/TMS_SD_Poster.BMLQhRwC.jpg",
     "dist/_astro/SEC_PowerGrid_topView.DftD_lEX.jpg",
-    "dist/_astro/SEC_PowerGrid_selfie.CX3Nvm_0.jpg",
-    "dist/_astro/SEC_PowerGrid_holes.Ch_05-Wp.jpg",
-    "dist/_astro/Purpl_vacuumChamber.DPm8pa3f.jpg",
-    "dist/_astro/Purpl_icon.BZd55J63.png",
+    "dist/_astro/SEC_PowerGrid_tiled.BUlFHKH1.png",
     "dist/_astro/SEC_PowerGrid_container.DYj1iFLW.jpg",
+    "dist/_astro/SEC_PowerGrid_selfie.CX3Nvm_0.jpg",
+    "dist/_astro/Purpl_vacuumChamber.DPm8pa3f.jpg",
+    "dist/_astro/Purpl_plasma.Bj3LAvDy.png",
+    "dist/_astro/Purpl_icon.BZd55J63.png",
     "dist/_astro/Purpl_CAD.Bl7Nz538.png",
+    "dist/_astro/MXene_ppe.DoN-57hb.jpg",
+    "src/content/pages/publications.md",
+    "src/content/pages/honors.md",
     "src/content/personal/Crystal_Growing.md",
     "src/content/pages/index.md",
-    "src/content/pages/about.md",
     "src/content/pages/resume.md",
     "src/content/research/Ellipsometry.md",
     "src/content/personal/example-activity.md",
@@ -255,7 +255,6 @@
     "node_modules/rehype-katex/node_modules/commander/Readme.md",
     "node_modules/micromark-extension-math/node_modules/commander/Readme.md",
     "node_modules/katex/node_modules/commander/Readme.md",
-    "node_modules/katex/contrib/mhchem/README.md",
-    "node_modules/katex/contrib/mathtex-script-type/README.md"
+    "node_modules/katex/contrib/mhchem/README.md"
   ]
 }
